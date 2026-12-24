@@ -1,0 +1,38 @@
+name: Repack TrollVNC Vietnamese
+
+on:
+  workflow_dispatch:
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build deps for ldid
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential libssl-dev libplist-dev unzip zip curl
+
+      - name: Build ldid (Procursus)
+        run: |
+          git clone --depth 1 https://github.com/ProcursusTeam/ldid.git /tmp/ldid
+          make -C /tmp/ldid -j$(nproc)
+          sudo cp /tmp/ldid/ldid /usr/local/bin/ldid
+
+      - name: Repack and re-sign TrollVNC.tipa
+        run: |
+          mkdir -p work out
+          curl -L -o work/orig.tipa "https://github.com/codebywin/TrollVNC/releases/download/v3.2-272/TrollVNC_3.2-272.tipa"
+          unzip -q work/orig.tipa -d work/unpacked
+          cp prefs/TrollVNCPrefs/Resources/Root.plist work/unpacked/Payload/TrollVNC.app/TrollVNCPrefs.bundle/Root.plist
+          cp prefs/TrollVNCPrefs/Resources/en.lproj/Localizable.strings work/unpacked/Payload/TrollVNC.app/TrollVNCPrefs.bundle/en.lproj/Localizable.strings
+          ldid -Sapp/TrollVNC/TrollVNC/TrollVNC.entitlements work/unpacked/Payload/TrollVNC.app
+          cd work/unpacked
+          zip -yqr ../../out/TrollVNC_3.2-272_vi.tipa Payload
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: trollvnc-vi-tipa
+          path: out/TrollVNC_3.2-272_vi.tipa
