@@ -17,19 +17,16 @@
 "A VNC client disconnected from %@." = "A VNC client disconnected from %@.";
 
 /* No comment provided by engineer. */
-"Apply" = "Apply";
+"Apply" = "Áp dụng";
 
 /* No comment provided by engineer. */
-"Apply Changes" = "Apply Changes";
+"Apply Changes" = "Áp dụng thay đổi";
 
 /* No comment provided by engineer. */
-"Are you sure you want to reset all settings to their defaults?" = "Are you sure you want to reset all settings to their defaults?";
+"Are you sure you want to reset all settings to their defaults?" = "Bạn có chắc muốn khôi phục tất cả cài đặt về mặc định?";
 
 /* No comment provided by engineer. */
-"Are you sure you want to restart the VNC service?" = "Are you sure you want to restart the VNC service?";
-
-/* No comment provided by engineer. */
-"Bind address must be a valid IPv4/IPv6 literal, or empty to listen on all interfaces." = "Bind address must be a valid IPv4/IPv6 literal, or empty to listen on all interfaces.";
+"Are you sure you want to restart the VNC service?" = "Bạn có chắc muốn khởi động lại dịch vụ VNC?";
 
 /* No comment provided by engineer. */
 "Block" = "Block";
@@ -38,7 +35,7 @@
 "Block Client" = "Block Client";
 
 /* No comment provided by engineer. */
-"Cancel" = "Cancel";
+"Cancel" = "Hủy";
 
 /* No comment provided by engineer. */
 "Cannot parse text with UTF-8 encoding: “%@”." = "Cannot parse text with UTF-8 encoding: “%@”.";
@@ -47,10 +44,10 @@
 "Certificate Not Found" = "Certificate Not Found";
 
 /* No comment provided by engineer. */
-"Clients" = "Clients";
+"Clients" = "Máy đang xem";
 
 /* No comment provided by engineer. */
-"Confirm" = "Confirm";
+"Confirm" = "Xác nhận";
 
 /* No comment provided by engineer. */
 "Connected %@" = "Connected %@";
@@ -65,13 +62,13 @@
 "Copy ID" = "Copy ID";
 
 /* No comment provided by engineer. */
-"Current IP Address: %@" = "Current IP Address: %@";
+"Current IP Address: %@" = "IP hiện tại: %@";
 
 /* No comment provided by engineer. */
-"Disconnect" = "Disconnect";
+"Disconnect" = "Ngắt kết nối";
 
 /* No comment provided by engineer. */
-"Disconnect All" = "Disconnect All";
+"Disconnect All" = "Ngắt tất cả";
 
 /* No comment provided by engineer. */
 "Disconnect Client" = "Disconnect Client";
@@ -93,9 +90,6 @@
 
 /* No comment provided by engineer. */
 "Generation Succeeded" = "Generation Succeeded";
-
-/* No comment provided by engineer. */
-"Invalid Bind Address" = "Invalid Bind Address";
 
 /* No comment provided by engineer. */
 "Invalid Port" = "Invalid Port";
@@ -140,6 +134,9 @@
 "Reverse Connection: %@" = "Reverse Connection: %@";
 
 /* No comment provided by engineer. */
+"The self-signed CA certificate and private key have been successfully generated. You need to trust this certificate in your client browser or operating system. Restart the service to apply the changes." = "The self-signed CA certificate and private key have been successfully generated. You need to trust this certificate in your client browser or operating system. Restart the service to apply the changes.";
+
+/* No comment provided by engineer. */
 "Skip This Version" = "Skip This Version";
 
 /* No comment provided by engineer. */
@@ -147,9 +144,6 @@
 
 /* No comment provided by engineer. */
 "The content of text file “%@” is empty." = "The content of text file “%@” is empty.";
-
-/* No comment provided by engineer. */
-"The self-signed CA certificate and private key have been successfully generated. You need to trust this certificate in your client browser or operating system. Restart the service to apply the changes." = "The self-signed CA certificate and private key have been successfully generated. You need to trust this certificate in your client browser or operating system. Restart the service to apply the changes.";
 
 /* trollvncserver */
 "There are %d active VNC clients." = "There are %d active VNC clients.";
